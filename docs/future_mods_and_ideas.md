@@ -80,11 +80,19 @@ Mods con un potencial gigantesco, pero que requieren decisiones de diseño o un 
 
 Mods que por incompatibilidad de versión, saturación redundante o choque frontal con el diseño del modpack se recomienda **no incluir**.
 
-1. **Incompatibilidad de Versión (No existen en 1.12.2):**
+1. **Incompatibilidad de Versión (Depurados y eliminados de `marcador_14_12_26.html`):**
    - *Deeper and Darker* (Creado para 1.19+ enfocado en el Warden).
-   - *AE2 Things [Forge]* (Originalmente para 1.16+ / 1.18+).
-   - *Blue Skies* (Su versión estable y completa es de 1.14+ en adelante).
-   - *SwordCraftOnline 1.19.2*.
+   - *AE2 Things [Forge]* (Originalmente para 1.18+ / 1.19+).
+   - *SwordCraftOnline 1.19.2* (Mod para 1.19.2).
+   - *OptiForge* (Exclusivo de 1.15.2 - 1.16.5; en 1.12.2 no es necesario).
+   - *Doggy Talents Next* (Reescritura para 1.18+ / 1.20+; se mantiene la versión clásica de 1.12.2).
+   - *From Another World* (Exclusivo de 1.19.4 / 1.20.1).
+   - *Beasts and Bots* (Exclusivo de 1.16.5).
+   - *Berserk Mod* (Exclusivo de 1.16.5 / 1.18.2).
+   - *Haywire Robots, Bandits and Guns* (Exclusivo de 1.16.5 / 1.18.2).
+   - *Fyction Evolution / Fyction Additions* (Exclusivo de 1.17+ / 1.18+).
+   - *Robot Wasteland* (Exclusivo de 1.16.5).
+   - *MATLAB Cody* (Enlace erróneo a sitio web de problemas matemáticos).
 
 2. **Mecánicas Ultra-Hardcore Frustrantes ("SOY UN HDP"):**
    - *Pollution of the Realms & Pollutant Pump:* Añade contaminación por smog, azufre y carbono que asfixia al jugador cerca de las máquinas. Aunque suena realista para sci-fi, suele frustrar a los jugadores que montan fábricas grandes de IC2/IE.
