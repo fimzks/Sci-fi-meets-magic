@@ -24,6 +24,10 @@ Bienvenido a la documentación oficial de **Sci-Fi Meets Magic**, un modpack par
    - Lista de ítems ocultos en JEI y eliminados del OreDict.
    - Seguimiento del archivo `corregir mod pack.txt` (errores conocidos, balance de dragones, compatibilidad de biomas en Calisto y tareas de desarrollo).
 
+5. [**Backlog de Ideas y Futuras Adiciones** (`future_mods_and_ideas.md`)](./future_mods_and_ideas.md)
+   - Evaluación y clasificación de más de 130 mods candidatos extraídos de `marcador_14_12_26.html`.
+   - Categorización por viabilidad: *Imprescindibles/Oro puro*, *En evaluación ("Veríamos")* y *Poco probables/Descartables*.
+
 ---
 
 ## 🚀 Filosofía del Modpack: "Sci-Fi Meets Magic"
