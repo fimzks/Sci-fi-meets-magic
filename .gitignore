@@ -30,3 +30,5 @@ config/jei/worldSettings.cfg
 config/brandon3055/contributors.json
 config/AppliedEnergistics2/items.csv
 config/AppliedEnergistics2/items.csv
+graphify-out/cache/
+
